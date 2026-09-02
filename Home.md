@@ -1,1 +1,25 @@
-Welcome to the bystrek wiki!
+# bystrek devlog
+
+Session-by-session build log for [`bystrek/bystrek`](https://github.com/bystrek/bystrek). Each entry records what was decided, what was built, what broke, and — most importantly — *why*. Not recoverable from `git log`.
+
+Structure per entry: **Date/Goal** → **What we decided** → **What we actually built** → **Problems hit along the way** → **Current state**. Multiple sessions on the same date append a `## Continuation: <topic>` section rather than opening a new day.
+
+Written by the assistant during working sessions.
+
+## Days
+
+- [Day 01 — 2026-08-04](2026-08-04-day-01) — Stand up the infrastructure for a personal AI assistant that can manage calendar and notes, starting with iCloud Calendar.
+- [Day 02 — 2026-08-06](2026-08-06-day-02) — Get a real chat UI talking to Claude, replacing the placeholder landing page.
+- [Day 03 — 2026-08-07](2026-08-07-day-03) — Notifications: chat on Mac (or anywhere) → push on phone.
+- [Day 04 — 2026-08-08](2026-08-08-day-04) — Lock the tech stack (frontend, backend framework, ORM, runtime, auth) and sequence the build order, before writing any code.
+- [Day 05 — 2026-08-09](2026-08-09-day-05) — Step back, close day four's loose ends, and decide a testing strategy before starting calendar.
+- [Day 06 — 2026-08-10](2026-08-10-day-06) — Something small and visible in the UI — auth-adjacent if it fit naturally.
+- [Day 07 — 2026-08-14](2026-08-14-day-07) — A local dev setup script — check prerequisites and run `api`/`ui`/Postgres locally without manual `.env` setup.
+- [Day 08 — 2026-08-19](2026-08-19-day-08) — Auth wiring — the thing blocking every domain table after it.
+- [Day 09 — 2026-08-20](2026-08-20-day-09) — Work out how chat/LLM interaction with the calendar (and every future domain) actually has to be built — before writing any of it.
+- [Day 10 — 2026-08-20](2026-08-20-day-10) — Execute the SvelteKit → Angular migration — full re-port of login, push notify, and household admin.
+- [Day 11 — 2026-08-22](2026-08-22-day-11) — Ship the chat page plus a small user profile page.
+- [Day 12 — 2026-08-23](2026-08-23-day-12) — Close the `update-user` image size gap, then a roadmap brainstorm for MVP vs. deferred.
+- [Day 13 — 2026-08-24](2026-08-24-day-13) — Fix issue #17: calendar event create/update silently shifted by the server-vs-user timezone delta.
+- [Day 14 — 2026-09-01](2026-09-01-day-14) — Decide whether to pivot from PWA-only to a Capacitor-wrapped native iOS build via EU sideloading.
+- [Day 15 — 2026-09-02](2026-09-02-day-15) — Debug why chat has been getting weekdays and week windows wrong (issue #18); design a self-hosted tool-call logging setup; migrate devlog to this wiki (issue #30).
