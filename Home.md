@@ -22,4 +22,4 @@ Written by the assistant during working sessions.
 - [Day 12 — 2026-08-23](2026-08-23-day-12) — Close the `update-user` image size gap, then a roadmap brainstorm for MVP vs. deferred.
 - [Day 13 — 2026-08-24](2026-08-24-day-13) — Fix issue #17: calendar event create/update silently shifted by the server-vs-user timezone delta.
 - [Day 14 — 2026-09-01](2026-09-01-day-14) — Decide whether to pivot from PWA-only to a Capacitor-wrapped native iOS build via EU sideloading.
-- [Day 15 — 2026-09-02](2026-09-02-day-15) — Debug why chat has been getting weekdays and week windows wrong (issue #18); design a self-hosted tool-call logging setup; migrate devlog to this wiki (issue #30).
+- [Day 15 — 2026-09-02](2026-09-02-day-15) — Debug why chat has been getting weekdays and week windows wrong (issue #18); design a self-hosted tool-call logging setup; migrate devlog to this wiki (issue #30); redraw the logo as a chunky block "b" to close the post-brutalist UI punch list (issue #25).
