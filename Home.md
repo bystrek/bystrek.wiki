@@ -27,3 +27,9 @@ Written by the assistant during working sessions.
 - [Day 17 — 2026-09-04](2026-09-04-day-17) — Build the Agenda view (issue #37) end to end: Claude Design mockup, `GET /calendar/events` endpoints (PR #57, merged), and the day/week/detail UI (PR #58) — plus a real timezone display bug caught against real data.
 - [Day 18 — 2026-09-12](2026-09-12-day-18) — Migrate bystrek.dev off the DigitalOcean droplet to the home server: pull-based deploy via webhook behind Cloudflare Tunnel, replacing SSH push. Droplet destroyed.
 - [Day 19 — 2026-09-13](2026-09-13-day-19) — Remove model-evaluation tooling from the application stack and archive the Ollama evaluation decisions here.
+- [Day 20 — 2026-09-14](2026-09-14-day-20) — Kick off the Compose → k3s/Flux migration: scope a read-only Cloudflare inventory token and write the full GitOps desired state offline (Bundles 1–2).
+- [Day 21 — 2026-09-15](2026-09-15-day-21) — Realize the only remote path in runs through the tunnel about to be replaced, and design permanent break-glass recovery access instead of proceeding off-site.
+- [Day 22 — 2026-09-16](2026-09-16-day-22) — Build and prove a break-glass SSH hostname as an independent, reboot-safe SSH path before touching the legacy runtime (Bundle 2.5).
+- [Day 23 — 2026-09-17](2026-09-17-day-23) — Stand up the empty k3s/Flux platform and restore BookOrbit, Bystrek, AdGuard, and Ollama/Open WebUI onto it (Bundles 3–4).
+- [Day 24 — 2026-09-18](2026-09-18-day-24) — Cut production DNS over to k3s, fix a restored-data chat-history 500 and a host DNS outage caused by AdGuard's LAN DNS service, then drop LAN DNS for good.
+- [Day 25 — 2026-09-22](2026-09-22-day-25) — Close out Bundle 5 (session ran past midnight): gate deploys on CalVer release tags instead of `main`, validate the cutover, remove the legacy webhook and Compose-era Cloudflare resources.
