@@ -33,3 +33,4 @@ Written by the assistant during working sessions.
 - [Day 23 — 2026-09-17](2026-09-17-day-23) — Stand up the empty k3s/Flux platform and restore BookOrbit, Bystrek, AdGuard, and Ollama/Open WebUI onto it (Bundles 3–4).
 - [Day 24 — 2026-09-18](2026-09-18-day-24) — Cut production DNS over to k3s, fix a restored-data chat-history 500 and a host DNS outage caused by AdGuard's LAN DNS service, then drop LAN DNS for good.
 - [Day 25 — 2026-09-22](2026-09-22-day-25) — Close out Bundle 5 (session ran past midnight): gate deploys on CalVer release tags instead of `main`, validate the cutover, remove the legacy webhook and Compose-era Cloudflare resources.
+- [Day 26 — 2026-09-23](2026-09-23-day-26) — Add Jellyfin to the homelab: Tailscale-only remote access (partially reversing its decommission), a DNS-only tailnet hostname, and HTTPS through a separate Traefik entrypoint so video never touches Cloudflare.
